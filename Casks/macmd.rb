@@ -1,6 +1,6 @@
 cask "macmd" do
-  version "0.9.0"
-  sha256 "1f52aca984673b1ea42d4343ccad032536892e83a6a2caac33150a7fe9c473e0"
+  version "0.10.0"
+  sha256 "8f5bee7243f3eab229b3b49a2028c1aa4654822625d74705ef1a2ac91d7f09e6"
 
   url "https://github.com/rodanr/MacMD/releases/download/v#{version}/MacMD-#{version}.dmg"
   name "MacMD"
