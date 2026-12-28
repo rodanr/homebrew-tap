@@ -1,6 +1,6 @@
 cask "pocketremote" do
-  version "1.0.5"
-  sha256 "6d45aa1e5a4eb5302aa6ad2de41f87bbe6b831082477866b92df0aac33e78c79"
+  version "1.1.1"
+  sha256 "52b6f48b94a9a4b9c333a1b1ee5e74f6e78198415df89182e4814292b414bae8"
 
   url "https://github.com/rodanr/PocketRemote/releases/download/v#{version}/PocketRemote-#{version}.dmg"
   name "PocketRemote"
